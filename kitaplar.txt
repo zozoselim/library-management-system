@@ -1,0 +1,94 @@
+1,Muhendislik Prensipleri,Elif Kaya,Muhendislik,Oduncte
+2,Makine Muhendisligi,Zeynep Kara,Bilim,Raf
+3,Turk Islam Dusuncesi,Jane Smith,Tarih,Raf
+4,Muhendislik Prensipleri,Mehmet Akif,Sanat,Raf
+5,Makine Muhendisligi,Mustafa Arslan,Matematik,Raf
+6,Muhendislik Prensipleri,Elif Kaya,Ekonomi,Oduncte
+7,Turk Islam Dusuncesi,Jane Smith,Psikoloji,Raf
+8,Psikolojinin Temelleri,John Doe,Roman,Raf
+9,Ekonomi Teorileri,Jane Smith,Bilim,Raf
+10,Genetik Bilim,Elif Kaya,Muhendislik,Oduncte
+11,Kuantum Mekanigi,Ahmet Yilmaz,Sanat,Raf
+12,Turk Islam Dusuncesi,Furkan Yildiz,Muhendislik,Raf
+13,Cagdas Sanatlar,Furkan Yildiz,Bilim,Oduncte
+14,Felsefe Tarihi,Mustafa Arslan,Felsefe,Oduncte
+15,Istatistik,Furkan Yildiz,Felsefe,Oduncte
+16,Genetik Bilim,Mehmet Akif,Muhendislik,Oduncte
+17,Muhendislik Prensipleri,Mustafa Arslan,Roman,Raf
+18,Kuantum Mekanigi,Zeynep Kara,Teknik,Raf
+19,Turk Tarihi,Mehmet Akif,Tarih,Oduncte
+20,Genetik Bilim,Mustafa Arslan,Ekonomi,Raf
+21,Bilimsel Dusunce,Mustafa Arslan,Muhendislik,Raf
+22,Muhendislik Prensipleri,Mustafa Arslan,Matematik,Raf
+23,Mikroekonomi,Zeynep Kara,Tarih,Raf
+24,Muhendislik Prensipleri,Zeynep Kara,Matematik,Raf
+25,Elektrik Devreleri,Elif Kaya,Roman,Oduncte
+26,Istatistik,Ahmet Yilmaz,Matematik,Oduncte
+27,Cagdas Sanatlar,Ahmet Yilmaz,Felsefe,Raf
+28,Cagdas Sanatlar,Elif Kaya,Sanat,Raf
+29,Ekonomi Teorileri,Elif Kaya,Sanat,Raf
+30,Muhendislik Prensipleri,Elif Kaya,Matematik,Oduncte
+31,Bilimsel Dusunce,Jane Smith,Matematik,Raf
+32,Elektrik Devreleri,Furkan Yildiz,Roman,Raf
+33,Modern Fizik,Zeynep Kara,Roman,Raf
+34,Turk Tarihi,Ahmet Yilmaz,Sanat,Oduncte
+35,Turk Tarihi,Jane Smith,Ekonomi,Raf
+36,Muhendislik Prensipleri,John Doe,Tarih,Raf
+37,Veri Yapilari,Mustafa Arslan,Tarih,Raf
+38,Modern Fizik,Mustafa Arslan,Sanat,Raf
+39,Genetik Bilim,Mustafa Arslan,Bilim,Raf
+40,Psikolojinin Temelleri,Ali Can,Tarih,Oduncte
+41,Modern Fizik,Mehmet Akif,Muhendislik,Oduncte
+42,Modern Fizik,Ahmet Yilmaz,Matematik,Raf
+43,Ekonomi Teorileri,Furkan Yildiz,Sanat,Raf
+44,Genetik Bilim,Zeynep Kara,Sanat,Raf
+45,Muhendislik Prensipleri,Mehmet Akif,Tarih,Raf
+46,Elektrik Devreleri,Huseyin Polat,Felsefe,Oduncte
+47,Psikolojinin Temelleri,Zeynep Kara,Psikoloji,Raf
+48,Muhendislik Prensipleri,Jane Smith,Roman,Raf
+49,Kuantum Mekanigi,John Doe,Muhendislik,Raf
+50,Modern Fizik,Zeynep Kara,Tarih,Oduncte
+51,Cagdas Sanatlar,Huseyin Polat,Bilim,Oduncte
+52,Istatistik,Furkan Yildiz,Bilim,Raf
+53,Yapay Zeka,Elif Kaya,Muhendislik,Raf
+54,Turk Islam Dusuncesi,Zeynep Kara,Muhendislik,Raf
+55,Kuantum Mekanigi,Elif Kaya,Matematik,Raf
+56,Psikolojinin Temelleri,John Doe,Ekonomi,Raf
+57,Matematiksel Yontemler,Mehmet Akif,Ekonomi,Raf
+58,Cagdas Sanatlar,Ali Can,Matematik,Raf
+59,Muhendislik Prensipleri,John Doe,Muhendislik,Raf
+60,Psikolojinin Temelleri,Jane Smith,Roman,Raf
+61,Veri Yapilari,Ali Can,Felsefe,Raf
+62,Mikroekonomi,Elif Kaya,Sanat,Raf
+63,Genetik Bilim,Zeynep Kara,Matematik,Raf
+64,Fiziksel Kimya,Huseyin Polat,Ekonomi,Raf
+65,Bilimsel Dusunce,Ali Can,Roman,Oduncte
+66,Psikolojinin Temelleri,Ahmet Yilmaz,Matematik,Raf
+67,Muhendislik Prensipleri,Furkan Yildiz,Sanat,Oduncte
+68,Elektrik Devreleri,Zeynep Kara,Muhendislik,Raf
+69,Matematiksel Yontemler,Huseyin Polat,Psikoloji,Raf
+70,Turk Islam Dusuncesi,Mustafa Arslan,Bilim,Raf
+71,Modern Fizik,Ahmet Yilmaz,Felsefe,Raf
+72,Makine Muhendisligi,Mustafa Arslan,Felsefe,Raf
+73,Fiziksel Kimya,Huseyin Polat,Felsefe,Raf
+74,Istatistik,Mehmet Akif,Teknik,Raf
+75,Cagdas Sanatlar,Jane Smith,Tarih,Raf
+76,Mikroekonomi,Furkan Yildiz,Felsefe,Oduncte
+77,Genetik Bilim,Furkan Yildiz,Muhendislik,Raf
+78,Makine Muhendisligi,John Doe,Tarih,Oduncte
+79,Sosyoloji,Mustafa Arslan,Teknik,Raf
+80,Istatistik,Zeynep Kara,Psikoloji,Raf
+81,Felsefe Tarihi,Huseyin Polat,Psikoloji,Raf
+82,Kuantum Mekanigi,Ali Can,Teknik,Raf
+83,Fiziksel Kimya,Jane Smith,Muhendislik,Raf
+84,Fiziksel Kimya,Ali Can,Ekonomi,Raf
+85,Ekonomi Teorileri,Huseyin Polat,Teknik,Oduncte
+86,Matematiksel Yontemler,Mustafa Arslan,Roman,Oduncte
+87,Istatistik,Furkan Yildiz,Roman,Raf
+88,Fiziksel Kimya,Elif Kaya,Tarih,Oduncte
+89,Psikolojinin Temelleri,Ahmet Yilmaz,Teknik,Raf
+90,Kuantum Mekanigi,Zeynep Kara,Teknik,Oduncte
+91,Matematiksel Yontemler,Elif Kaya,Bilim,Raf
+93,Turk Tarihi,Zeynep Kara,Sanat,Oduncte
+94,Matematiksel Yontemler,Zeynep Kara,Sanat,Raf
+95,Turk Tarihi,Ali Can,Tarih,Oduncte
